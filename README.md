@@ -2,7 +2,7 @@
 
 > An AI chat widget that answers visitor questions from a website's own content and books appointments straight into Google Calendar.
 
-**Status:** 🚧 Building in public (started Dec 2026). This README is the design. Code is added as each roadmap item works.
+**Status:** This README is the design. Code is added as each roadmap item works.
 
 > **Background:** I built the first version of this agent during a Tech Innovation initiative at work. This repository is an independent rebuild from scratch — no company code, credentials or client data.
 
